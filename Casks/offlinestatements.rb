@@ -1,6 +1,6 @@
 cask "offlinestatements" do
-  version "1.0.1"
-  sha256 "7962118592fa4b144b84d6963bd178c9f454ed5ed5429194bd8f05b3965bd332"
+  version "1.0.2"
+  sha256 "b9464fc7c6ea91cf8ff94dd9e1bdb29bacd5c11ce7088b231f6d1ed69971be9d"
 
   url "https://offlinestatements.app/api/download"
   name "OfflineStatements"
