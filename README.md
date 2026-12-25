@@ -8,7 +8,15 @@ Official Homebrew tap for [Offline Mac Tools](https://offlinemactools.com): nati
 brew tap offlinemactools/tap
 ```
 
-### Free & Open-Source CLI Utilities
+### Free & Open-Source Mac Utilities (MIT)
+
+**OfflineCopy** (100% offline menu-bar app to copy text from screen or images and search local clipboard history, with zero Accessibility, zero Input Monitoring, and zero network connections):
+
+```bash
+brew install --cask offlinemactools/tap/offlinecopy
+```
+
+Learn more: [offlinemactools.com/offlinecopy](https://offlinemactools.com/offlinecopy/) | [github.com/offlinemactools/offlinecopy](https://github.com/offlinemactools/offlinecopy)
 
 **MailCage** (Read-only Apple Mail sandbox for AI coding agents on macOS, MIT):
 
