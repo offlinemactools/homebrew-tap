@@ -1,6 +1,6 @@
 cask "offlinephotos" do
-  version "1.0.0"
-  sha256 "f5378629821df7383cf4d259f5172741512d658dbc167705942026aaa87eac7b"
+  version "1.1.0"
+  sha256 "6107f839e193c5cec48345ed35e1a1875311d263da700fbd5d1efdd46774300f"
 
   url "https://offlinephotos.app/api/download?src=homebrew"
   name "OfflinePhotos"
